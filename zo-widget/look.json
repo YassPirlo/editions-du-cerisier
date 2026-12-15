@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "Zo Discord server: who is in each voice channel now, count in voice, count online, open server", "asked": "", "theme": false, "build": "news",
+"things": ["on-air lamp", "microphone", "sound wave", "headphones", "room door with names", "speaker grille"],
+"ideas": [
+{"name": "On air lamp", "body": "deep night ground, a lamp pill that glows coral when someone talks, gray when empty", "holds": "lamp shows count in voice, rows are channels with names of people", "detail": "no avatars art, no channel topics", "own": false, "ground": "#15131F #221E33 #FF6B5A #F4F1FF, dark twin same", "type": "rounded", "rows": "channel name bold, names of people under it, count at right", "fit": 5, "calm": false},
+{"name": "Sound bars", "body": "violet ground, each channel a level bar whose length is the people in it", "holds": "bar length is people per channel", "detail": "no names in small", "own": false, "ground": "#2B2470 #3A3190 #B9F27C #FFFFFF", "type": "rounded", "rows": "bar with channel name on it", "fit": 3, "calm": false},
+{"name": "Room doors", "body": "light ground, each channel a door tile with initials dots", "holds": "dots are people", "detail": "no online count", "own": false, "ground": "#F3F1FA #FFFFFF #5B4BDB #1B1830, dark #17151F", "type": "rounded", "rows": "tiles in grid", "fit": 3, "calm": false},
+{"name": "Plain card", "body": "white card, ink and gray, one accent for the speaker icon", "holds": "count big, rows of channels", "detail": "no decoration", "own": false, "ground": "#FFFFFF #1C1C1E #6E6E73 #5865F2, dark #1C1C1E", "type": "default", "rows": "speaker icon, channel, names", "fit": 4, "calm": true}
+]}
